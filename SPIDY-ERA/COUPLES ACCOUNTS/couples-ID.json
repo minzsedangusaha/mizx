@@ -1,0 +1,1727 @@
+[
+  {
+    "couple_id": "16036277259_16036277260",
+    "account1": {
+      "uid": 5173687420,
+      "password": "minz_BIGBULLCHEATS_LM5CyVxu",
+      "name": "minqz⁶⁴⁷⁷",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277259",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzI1OSwibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZENFNWRQYnM0WT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijk4MTczMzRmYWFjZTVlNDhlYjAyMWJiYTI2NjExMGFlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NzQyMCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxNH0.RpSbttbuAb2LM8CGt9VskIrc9b8r6RBz2Incjmj7FbQ",
+      "thread_id": 22
+    },
+    "account2": {
+      "uid": 5173687300,
+      "account_id": "16036277260",
+      "name": "minqz⁸⁰⁶⁰",
+      "password": "minz_BIGBULLCHEATS_LxrWQED8",
+      "region": "ID",
+      "thread_id": 45,
+      "timestamp": "2026-06-14T19:40:25.764807"
+    },
+    "reason": "Sequential: 16036277259 & 16036277260",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:02"
+  },
+  {
+    "couple_id": "16036277183_16036277182",
+    "account1": {
+      "uid": 5173688299,
+      "password": "minz_BIGBULLCHEATS_kTyOMUmM",
+      "name": "minqz⁵²⁶¹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277183",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzE4Mywibmlja25hbWUiOiJYQXhiU1VQYTR0YWdpb2JuMHFhQSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYjBlOTdhYzI5ZjQ2NWQ0OWJkMWVmNzdjMjk5YWFlZTAiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg4Mjk5LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODE0fQ.UmIGIaPXT2j8FWxx2VuXtCXrx3YZc-jDA9iDofzIiqM",
+      "thread_id": 190
+    },
+    "account2": {
+      "uid": 5173687005,
+      "account_id": "16036277182",
+      "name": "minqz¹⁵⁷⁵",
+      "password": "minz_BIGBULLCHEATS_ASSHSHgu",
+      "region": "ID",
+      "thread_id": 199,
+      "timestamp": "2026-06-14T19:41:02.599308"
+    },
+    "reason": "Sequential: 16036277183 & 16036277182",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:14"
+  },
+  {
+    "couple_id": "16036276715_16036276716",
+    "account1": {
+      "uid": 5173686396,
+      "password": "minz_BIGBULLCHEATS_qzmyzlxa",
+      "name": "minqz²¹⁶⁷",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276715",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NjcxNSwibmlja25hbWUiOiJYQXhiU1VQNjBhSGIydVhRaHVXTyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMzZmZTU2OGVmYjgxZTFmNmNhOTQ0NmQxOTM2ZTIzYTQiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg2Mzk2LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODExfQ.ct-6hNdErwvRLF1oRG2mttXWTtymbg-md30165FZcR0",
+      "thread_id": 174
+    },
+    "account2": {
+      "uid": 5173686236,
+      "account_id": "16036276716",
+      "name": "minqz⁸⁹⁴⁵",
+      "password": "minz_BIGBULLCHEATS_VK1VlCGp",
+      "region": "ID",
+      "thread_id": 189,
+      "timestamp": "2026-06-14T19:41:14.051993"
+    },
+    "reason": "Sequential: 16036276715 & 16036276716",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:14"
+  },
+  {
+    "couple_id": "16036277527_16036277528",
+    "account1": {
+      "uid": 5173687511,
+      "password": "minz_BIGBULLCHEATS_FFyTarwS",
+      "name": "minqz³¹⁴⁰",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277527",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzUyNywibmlja25hbWUiOiJYQXhiU1VQNjBLSGIydVhTaHVXSiIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiOGMyMWRhZGRlNmViY2I4NjkzMWU0MGUzYThjOWE2MTgiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg3NTExLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODE2fQ.mwD0H5p_VB42b4AR7VgX3TApyaflIckVmupmonvNIe0",
+      "thread_id": 58
+    },
+    "account2": {
+      "uid": 5173688074,
+      "account_id": "16036277528",
+      "name": "minqz⁹²⁴⁵",
+      "password": "minz_BIGBULLCHEATS_plrDWsTG",
+      "region": "ID",
+      "thread_id": 169,
+      "timestamp": "2026-06-14T19:41:02.599935"
+    },
+    "reason": "Sequential: 16036277527 & 16036277528",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:17"
+  },
+  {
+    "couple_id": "16036277538_16036277537",
+    "account1": {
+      "uid": 5173686566,
+      "password": "minz_BIGBULLCHEATS_qx67i9fz",
+      "name": "minqz⁵⁵²⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277538",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzUzOCwibmlja25hbWUiOiJYQXhiU1VQYTR0YUF1ZEdrMW9hNGhBPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjlhMTI1MjA4NGUyNzZlZGU4Yzk5Mjc0MjRkMjNiOTRkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjU2NiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxNn0.1_b9BxjROWE73K3XdEPmKX73M98nF5w09XCyzl3pEXM",
+      "thread_id": 147
+    },
+    "account2": {
+      "uid": 5173687490,
+      "account_id": "16036277537",
+      "name": "minqz⁰²⁰⁹",
+      "password": "minz_BIGBULLCHEATS_pkt1Ocdl",
+      "region": "ID",
+      "thread_id": 177,
+      "timestamp": "2026-06-14T19:40:58.053052"
+    },
+    "reason": "Sequential: 16036277538 & 16036277537",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:22"
+  },
+  {
+    "couple_id": "16036276789_16036276788",
+    "account1": {
+      "uid": 5173686351,
+      "password": "minz_BIGBULLCHEATS_uWoS24tO",
+      "name": "minqz³⁸⁷²",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276789",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3Njc4OSwibmlja25hbWUiOiJYQXhiU1VQNjBJSGpnSWJuMDZhTCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMmQ3Nzk1YjNlZGZjM2ZhZTVjM2Y0ODY0Y2IyNTRmMTEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg2MzUxLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODEyfQ.5qbSQshnajA_3FfiIfkttv2JHdvN-8KxTvDWhXGXPZQ",
+      "thread_id": 175
+    },
+    "account2": {
+      "uid": 5173686579,
+      "account_id": "16036276788",
+      "name": "minqz⁶⁹¹⁶",
+      "password": "minz_BIGBULLCHEATS_LAmMi9N0",
+      "region": "ID",
+      "thread_id": 182,
+      "timestamp": "2026-06-14T19:41:02.598987"
+    },
+    "reason": "Sequential: 16036276789 & 16036276788",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:22"
+  },
+  {
+    "couple_id": "16036277590_16036277591",
+    "account1": {
+      "uid": 5173688021,
+      "password": "minz_BIGBULLCHEATS_4EDekZB9",
+      "name": "minqz⁸⁸³⁵",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277590",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzU5MCwibmlja25hbWUiOiJYQXhiU1VQYTR0dUF1ZHlrMTRhNGh3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjY1YWVhMDA3Y2U0NjVlZDhlZGM0ZTkxOGE4ODRjMDU3IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4ODAyMSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxNX0.3q2w0s5NIdat9WE64SjZB069SvJG2P96SfXfyFGJMEI",
+      "thread_id": 137
+    },
+    "account2": {
+      "uid": 5173687542,
+      "account_id": "16036277591",
+      "name": "minqz⁸⁵⁹⁹",
+      "password": "minz_BIGBULLCHEATS_k1KgqGWW",
+      "region": "ID",
+      "thread_id": 184,
+      "timestamp": "2026-06-14T19:40:58.001823"
+    },
+    "reason": "Sequential: 16036277590 & 16036277591",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:23"
+  },
+  {
+    "couple_id": "16036277316_16036277315",
+    "account1": {
+      "uid": 5173687063,
+      "password": "minz_BIGBULLCHEATS_ZcLMrwIL",
+      "name": "minqz³⁴¹¹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277316",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzMxNiwibmlja25hbWUiOiJYQXhiU1VQNjBJSGpqS2JmcHQwPSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNTFmZDZlODI4OTQ3YTY0Y2NhMjA2MDQzOGJiYWVkMDEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg3MDYzLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODE1fQ.lhhrosIMMlPIp1wCTz2-OogGFNu3rhkkKegYirkizxY",
+      "thread_id": 135
+    },
+    "account2": {
+      "uid": 5173686599,
+      "account_id": "16036277315",
+      "name": "minqz⁸¹⁴⁰",
+      "password": "minz_BIGBULLCHEATS_4hiwXfj0",
+      "region": "ID",
+      "thread_id": 171,
+      "timestamp": "2026-06-14T19:41:00.744739"
+    },
+    "reason": "Sequential: 16036277316 & 16036277315",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:34"
+  },
+  {
+    "couple_id": "16036276846_16036276847",
+    "account1": {
+      "uid": 5173686537,
+      "password": "minz_BIGBULLCHEATS_njsezs98",
+      "name": "minqz⁰⁵⁰⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276846",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3Njg0Niwibmlja25hbWUiOiJYQXhiU1VQYTR0T0F1ZEdFNWRUYnM0az0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjdiNGZhNTU1MmNhODBkNDA4MWY1MWJhOWZjNjNkOGM5IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjUzNywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxMH0.XXnIl-hb0_z73gRY0l_kRMt-fFzUTe2-GxQpRL-LbfA",
+      "thread_id": 64
+    },
+    "account2": {
+      "uid": 5173686349,
+      "account_id": "16036276847",
+      "name": "minqz⁷⁴⁷⁴",
+      "password": "minz_BIGBULLCHEATS_TNrJxxe3",
+      "region": "ID",
+      "thread_id": 183,
+      "timestamp": "2026-06-14T19:41:13.522408"
+    },
+    "reason": "Sequential: 16036276846 & 16036276847",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:36"
+  },
+  {
+    "couple_id": "16036276929_16036276928",
+    "account1": {
+      "uid": 5173686478,
+      "password": "minz_BIGBULLCHEATS_v4PlhbTg",
+      "name": "minqz⁷⁷⁶⁵",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276929",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NjkyOSwibmlja25hbWUiOiJYQXhiU1VQYTR0U0F1ZE9FNWRMYnM0UT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImM0ZDRmYTE4YjQ4MGNiNjNmZmYyMGQ3ZjlhNzhjYzhiIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjQ3OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxMH0.Gw-VS1ZJlKiJDKLcBhi95UiNMqXsY6BGx8SWdZD7Bs0",
+      "thread_id": 7
+    },
+    "account2": {
+      "uid": 5173686667,
+      "account_id": "16036276928",
+      "name": "minqz⁷⁶⁸¹",
+      "password": "minz_BIGBULLCHEATS_BRgtI1Pg",
+      "region": "ID",
+      "thread_id": 19,
+      "timestamp": "2026-06-14T19:41:05.345567"
+    },
+    "reason": "Sequential: 16036276929 & 16036276928",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:40"
+  },
+  {
+    "couple_id": "16036277177_16036277176",
+    "account1": {
+      "uid": 5173687213,
+      "password": "minz_BIGBULLCHEATS_tS5Ki8pW",
+      "name": "minqz⁶¹⁵⁵",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277177",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzE3Nywibmlja25hbWUiOiJYQXhiU1VQYTR0V2dnWWJuMFlhNGh3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImNlZWM3MmUxMmEyZDMzMzU1MjdhMTJjNGY1NGFmNzhmIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NzIxMywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxM30._qiBK5R2Dbw8uC9sPqKbRao-8mEhrFmx6zmwcWpf480",
+      "thread_id": 86
+    },
+    "account2": {
+      "uid": 5173686632,
+      "account_id": "16036277176",
+      "name": "minqz⁶⁸⁸⁴",
+      "password": "minz_BIGBULLCHEATS_aj78Slif",
+      "region": "ID",
+      "thread_id": 8,
+      "timestamp": "2026-06-14T19:41:15.705110"
+    },
+    "reason": "Sequential: 16036277177 & 16036277176",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:42"
+  },
+  {
+    "couple_id": "16036276913_16036276912",
+    "account1": {
+      "uid": 5173686598,
+      "password": "minz_BIGBULLCHEATS_rHzoUlUw",
+      "name": "minqz⁷¹⁶²",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276913",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NjkxMywibmlja25hbWUiOiJYQXhiU1VQYTR0U2dnWWJuMHFhTCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNmYwYjM5OTFlYzFiZGJjODlhZWZkMTM3ODMxOGMwNWEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg2NTk4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODEzfQ.w7hOMqWG_IKCPqtxhs73-torSPXlWJLN7gHHnaoNLgE",
+      "thread_id": 30
+    },
+    "account2": {
+      "uid": 5173686613,
+      "account_id": "16036276912",
+      "name": "minqz⁷⁸¹¹",
+      "password": "minz_BIGBULLCHEATS_S4Tvg6VN",
+      "region": "ID",
+      "thread_id": 106,
+      "timestamp": "2026-06-14T19:40:21.758430"
+    },
+    "reason": "Sequential: 16036276913 & 16036276912",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:42"
+  },
+  {
+    "couple_id": "16036277106_16036277107",
+    "account1": {
+      "uid": 5173686091,
+      "password": "minz_BIGBULLCHEATS_xs5mBdeq",
+      "name": "minqz⁶⁹⁶³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277106",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzEwNiwibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZDJFNWRMN2dRPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjIwY2NhOTExZjYzMjIzOGRiOWJjNWY1ODU2NWI4Njc0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjA5MSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxMn0.J0ZG_4hMJDmSPcAMFcDXN3wTGote0kLQ51kE5qqO2Yw",
+      "thread_id": 172
+    },
+    "account2": {
+      "uid": 5173686423,
+      "account_id": "16036277107",
+      "name": "minqz¹¹⁹¹",
+      "password": "minz_BIGBULLCHEATS_qcPDjffq",
+      "region": "ID",
+      "thread_id": 54,
+      "timestamp": "2026-06-14T19:41:02.598148"
+    },
+    "reason": "Sequential: 16036277106 & 16036277107",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:48"
+  },
+  {
+    "couple_id": "16036282119_16036282118",
+    "account1": {
+      "uid": 5173697806,
+      "password": "minz_BIGBULLCHEATS_tI9zVDka",
+      "name": "minqz⁹⁴⁹¹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282119",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjExOSwibmlja25hbWUiOiJYQXhiU1VQYTR0cUF1ZENFNWQzN2l3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjE4Y2E1NzhkZmY4N2EwOTU2YWMwMmI5ZmYzYWEyOGRkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5NzgwNiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg2N30.NAKkQo0mvp349vUH1IcwCKbMw4XeJ01ZYTZX7VTLZ2U",
+      "thread_id": 184
+    },
+    "account2": {
+      "uid": 5173698129,
+      "account_id": "16036282118",
+      "name": "minqz⁰¹³⁸",
+      "password": "minz_BIGBULLCHEATS_EMGNIEc2",
+      "region": "ID",
+      "thread_id": 27,
+      "timestamp": "2026-06-14T19:41:13.925850"
+    },
+    "reason": "Sequential: 16036282119 & 16036282118",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:54"
+  },
+  {
+    "couple_id": "16036282253_16036282254",
+    "account1": {
+      "uid": 5173698110,
+      "password": "minz_BIGBULLCHEATS_OViEUDxr",
+      "name": "minqz¹¹⁶⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282253",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjI1Mywibmlja25hbWUiOiJYQXhiU1VQNjJxSGIydVhRaHVXUCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMjg2ZmEyOWQwODQ3NzQ3MjFjNWRjOThkMjhmMzkyN2EiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjk4MTEwLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODY3fQ.mIrSOmeWsBC3nPjamVaaLFRNn4gwr8UdsID8gGC2uWg",
+      "thread_id": 185
+    },
+    "account2": {
+      "uid": 5173698241,
+      "account_id": "16036282254",
+      "name": "minqz⁰¹⁴¹",
+      "password": "minz_BIGBULLCHEATS_5tRHNAEw",
+      "region": "ID",
+      "thread_id": 146,
+      "timestamp": "2026-06-14T19:41:13.922036"
+    },
+    "reason": "Sequential: 16036282253 & 16036282254",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:41:58"
+  },
+  {
+    "couple_id": "16036276628_16036276629",
+    "account1": {
+      "uid": 5173686523,
+      "password": "minz_BIGBULLCHEATS_tOeZLHxx",
+      "name": "minqz⁶⁹⁷⁵",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276628",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NjYyOCwibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZDJFNWRQYnM0UT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImI4NWMyMjI3YzRjOTk3YmY3M2Q0NzU1NjE5NGFhZDIyIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjUyMywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgwOH0.wqNDp9Pmy_aenHp-txL1lrBoR5iVEVJXmUgJ2ACZRiU",
+      "thread_id": 197
+    },
+    "account2": {
+      "uid": 5173686388,
+      "account_id": "16036276629",
+      "name": "minqz²⁸⁴²",
+      "password": "minz_BIGBULLCHEATS_HkWTNPyE",
+      "region": "ID",
+      "thread_id": 111,
+      "timestamp": "2026-06-14T19:41:08.724367"
+    },
+    "reason": "Sequential: 16036276628 & 16036276629",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:00"
+  },
+  {
+    "couple_id": "16036282321_16036282322",
+    "account1": {
+      "uid": 5173698308,
+      "password": "minz_BIGBULLCHEATS_E2oOQ88U",
+      "name": "minqz⁶⁷⁵¹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282321",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjMyMSwibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZE9FNWRIN2l3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjY3NGIwMDBlYmI4YTNmM2IzYzU4N2FmNTU2MmYzYzk2IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5ODMwOCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg2OH0.QGRfRnefB4QYNNxNkL9SEWspUt2WXr_u7hbzLNzFb4k",
+      "thread_id": 26
+    },
+    "account2": {
+      "uid": 5173697988,
+      "account_id": "16036282322",
+      "name": "minqz¹⁷⁷⁴",
+      "password": "minz_BIGBULLCHEATS_4Tl9WkoS",
+      "region": "ID",
+      "thread_id": 165,
+      "timestamp": "2026-06-14T19:41:15.738040"
+    },
+    "reason": "Sequential: 16036282321 & 16036282322",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:01"
+  },
+  {
+    "couple_id": "16036282292_16036282291",
+    "account1": {
+      "uid": 5173698297,
+      "password": "minz_BIGBULLCHEATS_ziLPB3kz",
+      "name": "minqz⁸⁵⁹⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282292",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjI5Miwibmlja25hbWUiOiJYQXhiU1VQYTR0dUF1ZEdFNWQzYnM0Yz0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImIxZmU0MGE1ZGNjMGI4ZjUwZDQwYmNhZTZjOWQ1ZmFhIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5ODI5NywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg2OX0.BE5YwBbWU4b9DbpVWQ3wwWJ1SmZL0Y2sUqadcU_F-cA",
+      "thread_id": 142
+    },
+    "account2": {
+      "uid": 5173698046,
+      "account_id": "16036282291",
+      "name": "minqz⁷⁶¹²",
+      "password": "minz_BIGBULLCHEATS_kirLWaKl",
+      "region": "ID",
+      "thread_id": 48,
+      "timestamp": "2026-06-14T19:41:13.887944"
+    },
+    "reason": "Sequential: 16036282292 & 16036282291",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:01"
+  },
+  {
+    "couple_id": "16036276659_16036276658",
+    "account1": {
+      "uid": 5173686347,
+      "password": "minz_BIGBULLCHEATS_Jj6JZEah",
+      "name": "minqz⁰⁶⁹⁰",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276659",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NjY1OSwibmlja25hbWUiOiJYQXhiU1VQYTR0T0F1ZEtFNWQzYnM0RT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImM2MmIxNjdjODkyNmYxYzNkZWZkODQ5MTE3YjQzMjVkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjM0NywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgwOX0.0xS8oXOmY6M_KdB3z2a2XEcFfSNFU9-LF1j8ri0dP3g",
+      "thread_id": 134
+    },
+    "account2": {
+      "uid": 5173686442,
+      "account_id": "16036276658",
+      "name": "minqz⁵⁹⁵¹",
+      "password": "minz_BIGBULLCHEATS_Z1JCl4ba",
+      "region": "ID",
+      "thread_id": 196,
+      "timestamp": "2026-06-14T19:41:02.582037"
+    },
+    "reason": "Sequential: 16036276659 & 16036276658",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:01"
+  },
+  {
+    "couple_id": "16036282014_16036282015",
+    "account1": {
+      "uid": 5173697613,
+      "password": "minz_BIGBULLCHEATS_yqy5bkwx",
+      "name": "minqz⁹¹¹³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282014",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjAxNCwibmlja25hbWUiOiJYQXhiU1VQYTR0cWdnYWJmcHRjPSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYTFjNmI0NmRmMTViOWQ1MDdjOGVhNjdlMzc0NzRiZTMiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjk3NjEzLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODY2fQ.lkPVdTU_P3WpVf6spAXE1iJ0ziri6FWhrgJgeXH9E5Q",
+      "thread_id": 24
+    },
+    "account2": {
+      "uid": 5173697691,
+      "account_id": "16036282015",
+      "name": "minqz⁹²¹⁰",
+      "password": "minz_BIGBULLCHEATS_lovOSgPX",
+      "region": "ID",
+      "thread_id": 192,
+      "timestamp": "2026-06-14T19:41:19.028562"
+    },
+    "reason": "Sequential: 16036282014 & 16036282015",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:02"
+  },
+  {
+    "couple_id": "16036277467_16036277466",
+    "account1": {
+      "uid": 5173686594,
+      "password": "minz_BIGBULLCHEATS_hQDSn9BE",
+      "name": "minqz⁹¹³⁷",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277467",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzQ2Nywibmlja25hbWUiOiJYQXhiU1VQYTR0cWdnYWJWaHVXTyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMTliMDYxYTVhMmNlZDg5MmEzNTZkZTAwMmM5YWQyMWIiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg2NTk0LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODE1fQ.o4LS67l_RRd4xjEDnXtcSN5Yh5i-djlQC3d4VkPmQo4",
+      "thread_id": 15
+    },
+    "account2": {
+      "uid": 5173686687,
+      "account_id": "16036277466",
+      "name": "minqz⁵⁷⁴³",
+      "password": "minz_BIGBULLCHEATS_GM8jtPHy",
+      "region": "ID",
+      "thread_id": 16,
+      "timestamp": "2026-06-14T19:41:04.040544"
+    },
+    "reason": "Sequential: 16036277467 & 16036277466",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:05"
+  },
+  {
+    "couple_id": "16036282245_16036282246",
+    "account1": {
+      "uid": 5173698264,
+      "password": "minz_BIGBULLCHEATS_YdKqr0F5",
+      "name": "minqz¹⁹³⁹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282245",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjI0NSwibmlja25hbWUiOiJYQXhiU1VQNjJvSGpnYWJWaHVXQSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiOTU1YzFkMDJlOTliNjQ0NGNhMjFlYmQwYThiNzEyNjEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjk4MjY0LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODY4fQ.a1kkZii0qrU7EJpj1gUgj9yVUKl4rIo86ZWJeuDRjXU",
+      "thread_id": 168
+    },
+    "account2": {
+      "uid": 5173697687,
+      "account_id": "16036282246",
+      "name": "minqz⁰⁸⁷¹",
+      "password": "minz_BIGBULLCHEATS_0w3x73ft",
+      "region": "ID",
+      "thread_id": 76,
+      "timestamp": "2026-06-14T19:41:14.149362"
+    },
+    "reason": "Sequential: 16036282245 & 16036282246",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:05"
+  },
+  {
+    "couple_id": "16036277266_16036277267",
+    "account1": {
+      "uid": 5173686562,
+      "password": "minz_BIGBULLCHEATS_3FVtHeyF",
+      "name": "minqz²⁶³³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277266",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzI2Niwibmlja25hbWUiOiJYQXhiU1VQNjBZSGpqcWJWcHRjPSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiZmI5YTI5ODZmODY4ZjY0ZmE0MzdjNTRhMjVmOGEwMzgiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg2NTYyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODE1fQ.1Y5PAQw9LQ97VbZpDMh3Y6MbQ4BiMWfin-yrNoc_1DM",
+      "thread_id": 1
+    },
+    "account2": {
+      "uid": 5173687471,
+      "account_id": "16036277267",
+      "name": "minqz⁷¹⁵⁸",
+      "password": "minz_BIGBULLCHEATS_okyLB1Ac",
+      "region": "ID",
+      "thread_id": 115,
+      "timestamp": "2026-06-14T19:40:22.725815"
+    },
+    "reason": "Sequential: 16036277266 & 16036277267",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:08"
+  },
+  {
+    "couple_id": "16036282142_16036282141",
+    "account1": {
+      "uid": 5173697931,
+      "password": "minz_BIGBULLCHEATS_uamzFA8m",
+      "name": "minqz²⁹⁹⁵",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282142",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjE0Miwibmlja25hbWUiOiJYQXhiU1VQNjBZSGpnWWJuM1lhNGh3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijg1ODNmMmRiYzIyMjRmNThhZGI3NzBhYzdmNmQzMTE4IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5NzkzMSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg2N30.LgbdWK5UIXTYfebtM4X_1eHCJ68CG5q5jwMhOaxBpkk",
+      "thread_id": 81
+    },
+    "account2": {
+      "uid": 5173698266,
+      "account_id": "16036282141",
+      "name": "minqz³⁵¹²",
+      "password": "minz_BIGBULLCHEATS_FBqOqiqG",
+      "region": "ID",
+      "thread_id": 87,
+      "timestamp": "2026-06-14T19:41:37.033421"
+    },
+    "reason": "Sequential: 16036282142 & 16036282141",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:09"
+  },
+  {
+    "couple_id": "16036277277_16036277276",
+    "account1": {
+      "uid": 5173687168,
+      "password": "minz_BIGBULLCHEATS_hHocYiV9",
+      "name": "minqz⁹⁴⁰²",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277277",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzI3Nywibmlja25hbWUiOiJYQXhiU1VQYTR0cUF1ZENFNWRUN2dBPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImFiYTM4ZGU0ODBhZjZmNmI1Y2I1MjI5YTNjNWU5ODg3IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NzE2OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxNH0.XSqNEl6lWxnMfWirpjZ5YS04y75rwxpH9inxas_FbWY",
+      "thread_id": 143
+    },
+    "account2": {
+      "uid": 5173686576,
+      "account_id": "16036277276",
+      "name": "minqz⁹²⁴⁷",
+      "password": "minz_BIGBULLCHEATS_GV35Oejf",
+      "region": "ID",
+      "thread_id": 62,
+      "timestamp": "2026-06-14T19:40:21.852703"
+    },
+    "reason": "Sequential: 16036277277 & 16036277276",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:10"
+  },
+  {
+    "couple_id": "16036277299_16036277298",
+    "account1": {
+      "uid": 5173688025,
+      "password": "minz_BIGBULLCHEATS_R0fbXMx4",
+      "name": "minqz¹⁴⁴³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277299",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzI5OSwibmlja25hbWUiOiJYQXhiU1VQNjJvSGpqSWJuMEthSyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMThiMzM4OWFlZmY1NDk0YzdiYTQ1MDEwNjU2NjEzODEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjg4MDI1LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODE0fQ.P3yqFmalokA1KluArHF4rC0nx9XyiNIfic1BrKh6_XE",
+      "thread_id": 21
+    },
+    "account2": {
+      "uid": 5173686513,
+      "account_id": "16036277298",
+      "name": "minqz⁸⁵⁰⁰",
+      "password": "minz_BIGBULLCHEATS_DoPmk2NV",
+      "region": "ID",
+      "thread_id": 76,
+      "timestamp": "2026-06-14T19:40:47.587281"
+    },
+    "reason": "Sequential: 16036277299 & 16036277298",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:14"
+  },
+  {
+    "couple_id": "16036276857_16036276856",
+    "account1": {
+      "uid": 5173686477,
+      "password": "minz_BIGBULLCHEATS_uMvxNH5l",
+      "name": "minqz⁴⁷⁴⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276857",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3Njg1Nywibmlja25hbWUiOiJYQXhiU1VQYTR0ZUF1ZE9FNWREYnM0az0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjAyYmYxY2M0YjQ0NjY5Yzc2ODUzMzY5ZTcwNjgwMjBkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjQ3NywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxMX0.7mENjuX48i3fsvGYbDW5PTPf87nHwHjNJjP-21fgklY",
+      "thread_id": 44
+    },
+    "account2": {
+      "uid": 5173685691,
+      "account_id": "16036276856",
+      "name": "minqz⁷⁷⁵⁸",
+      "password": "minz_BIGBULLCHEATS_la5kns2a",
+      "region": "ID",
+      "thread_id": 187,
+      "timestamp": "2026-06-14T19:41:00.350871"
+    },
+    "reason": "Sequential: 16036276857 & 16036276856",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:14"
+  },
+  {
+    "couple_id": "16036282136_16036282135",
+    "account1": {
+      "uid": 5173697911,
+      "password": "minz_BIGBULLCHEATS_noZnpYC8",
+      "name": "minqz⁰⁶²⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282136",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjEzNiwibmlja25hbWUiOiJYQXhiU1VQYTR0T0F1ZEtrMW9hNGhBPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjQ2NGFkNTJjOTJkOGU5NTJmZmNjZjA3ODU0NjgxMjA4IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5NzkxMSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg2N30.EqLczg1bFhcbGfUaDy8DsUM6EtNyqzJQ3fWDdxtCyJw",
+      "thread_id": 114
+    },
+    "account2": {
+      "uid": 5173698099,
+      "account_id": "16036282135",
+      "name": "minqz⁰⁴³⁴",
+      "password": "minz_BIGBULLCHEATS_Cw9CzW7x",
+      "region": "ID",
+      "thread_id": 129,
+      "timestamp": "2026-06-14T19:42:14.528540"
+    },
+    "reason": "Sequential: 16036282136 & 16036282135",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:15"
+  },
+  {
+    "couple_id": "16036287490_16036287491",
+    "account1": {
+      "uid": 5173709638,
+      "password": "minz_BIGBULLCHEATS_nNldmMMW",
+      "name": "minqz⁵⁰¹⁴",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287490",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzQ5MCwibmlja25hbWUiOiJYQXhiU1VQYTR0YUF1ZFNrM1lhNGhnPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjRmNDg3ZTc4NTY0ZWI5Y2M2YTU4ODMzY2Y1YmJmOWRhIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTYzOCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkyOX0.-eZNjrbpbVxpcfGejvxHYqY6stKZ3ao4M6BKZ-OK3jE",
+      "thread_id": 71
+    },
+    "account2": {
+      "uid": 5173709796,
+      "account_id": "16036287491",
+      "name": "minqz⁴⁴⁹⁹",
+      "password": "minz_BIGBULLCHEATS_ijVXwX8t",
+      "region": "ID",
+      "thread_id": 164,
+      "timestamp": "2026-06-14T19:42:14.678022"
+    },
+    "reason": "Sequential: 16036287490 & 16036287491",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:15"
+  },
+  {
+    "couple_id": "16036277310_16036277309",
+    "account1": {
+      "uid": 5173686235,
+      "password": "minz_BIGBULLCHEATS_IyTrRpdb",
+      "name": "minqz²⁴⁶⁴",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277310",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzMxMCwibmlja25hbWUiOiJYQXhiU1VQNjBZSGpqSWJuMG9hNGhnPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImViNWRmNTJjNTVmNWEyYTY1ZTMzM2UyNjk0M2JkNDA1IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjIzNSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxNn0.O4MKBqa6hg6xPftbOCoKbwnrsB9gJWqP0Iytk_HVOc8",
+      "thread_id": 36
+    },
+    "account2": {
+      "uid": 5173687463,
+      "account_id": "16036277309",
+      "name": "minqz⁷⁸⁴⁴",
+      "password": "minz_BIGBULLCHEATS_NyCWDTZ1",
+      "region": "ID",
+      "thread_id": 188,
+      "timestamp": "2026-06-14T19:41:25.294394"
+    },
+    "reason": "Sequential: 16036277310 & 16036277309",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:16"
+  },
+  {
+    "couple_id": "16036282068_16036282069",
+    "account1": {
+      "uid": 5173697789,
+      "password": "minz_BIGBULLCHEATS_e5FLNXFz",
+      "name": "minqz²⁸⁶⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282068",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjA2OCwibmlja25hbWUiOiJYQXhiU1VQNjBZSGpnSWJuMG9hNGhBPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjI3NTc0OTYxYjUzZGQ2MDUzOGFkMWFhNDZhNDI3MDYwIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5Nzc4OSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg2Nn0.nerJ-jGmvYoIG52gYr-4iUDD7l8KUQA7a_sDFuT8iFI",
+      "thread_id": 166
+    },
+    "account2": {
+      "uid": 5173697619,
+      "account_id": "16036282069",
+      "name": "minqz⁰³⁸⁶",
+      "password": "minz_BIGBULLCHEATS_GN14TaKE",
+      "region": "ID",
+      "thread_id": 132,
+      "timestamp": "2026-06-14T19:41:22.308035"
+    },
+    "reason": "Sequential: 16036282068 & 16036282069",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:17"
+  },
+  {
+    "couple_id": "16036282129_16036282130",
+    "account1": {
+      "uid": 5173697758,
+      "password": "minz_BIGBULLCHEATS_JoXfLceA",
+      "name": "minqz⁸³⁹⁷",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282129",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjEyOSwibmlja25hbWUiOiJYQXhiU1VQYTR0dWdpNGJuM1lhNGhRPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijc0NzE4MTBmNzEwMzM2YWZiNGM3MGJlMDk2NWY4MjY5IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5Nzc1OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg2N30.f4C4MOw_9S-8ZB2FyjQ9xpggafTUQG4iQibgX-9ZaXw",
+      "thread_id": 120
+    },
+    "account2": {
+      "uid": 5173697881,
+      "account_id": "16036282130",
+      "name": "minqz¹⁰⁵⁰",
+      "password": "minz_BIGBULLCHEATS_HUveOHWT",
+      "region": "ID",
+      "thread_id": 131,
+      "timestamp": "2026-06-14T19:42:02.424635"
+    },
+    "reason": "Sequential: 16036282129 & 16036282130",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:18"
+  },
+  {
+    "couple_id": "16036282663_16036282662",
+    "account1": {
+      "uid": 5173699065,
+      "password": "minz_BIGBULLCHEATS_upbvCYS4",
+      "name": "minqz⁹⁷⁴⁷",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282663",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjY2Mywibmlja25hbWUiOiJYQXhiU1VQYTR0cUF1ZE9FNWREYnM0WT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImM2MjNlYmJlZDk5ODAwNDU5ZGEyYzZiYTdlNWVmNjA3IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5OTA2NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg3MX0.1YAdj2cI4jxwrvTppvwwmtKxoEPrOK9zVJHL7IDslq0",
+      "thread_id": 171
+    },
+    "account2": {
+      "uid": 5173698931,
+      "account_id": "16036282662",
+      "name": "minqz²⁴⁷⁹",
+      "password": "minz_BIGBULLCHEATS_LxCGurmW",
+      "region": "ID",
+      "thread_id": 151,
+      "timestamp": "2026-06-14T19:41:51.326629"
+    },
+    "reason": "Sequential: 16036282663 & 16036282662",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:19"
+  },
+  {
+    "couple_id": "16036282351_16036282352",
+    "account1": {
+      "uid": 5173698317,
+      "password": "minz_BIGBULLCHEATS_0YTSjbNG",
+      "name": "minqz⁰⁹⁹⁹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282351",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjM1MSwibmlja25hbWUiOiJYQXhiU1VQYTR0T0F1ZDJFNWQzYnM0Zz0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjYwYWY0MzM2OWI2N2I1NzgzYmNhZjhhYTZjODc4NTI3IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5ODMxNywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg3MH0.9MrLzgBhdZYnetz-hRmd4-aF3ERwnpIl0pYNP5SYVNc",
+      "thread_id": 155
+    },
+    "account2": {
+      "uid": 5173698135,
+      "account_id": "16036282352",
+      "name": "minqz¹⁵³⁹",
+      "password": "minz_BIGBULLCHEATS_ojlDFGiL",
+      "region": "ID",
+      "thread_id": 148,
+      "timestamp": "2026-06-14T19:41:26.267192"
+    },
+    "reason": "Sequential: 16036282351 & 16036282352",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:23"
+  },
+  {
+    "couple_id": "16036287539_16036287540",
+    "account1": {
+      "uid": 5173709113,
+      "password": "minz_BIGBULLCHEATS_2KRdaexg",
+      "name": "minqz⁶⁵⁶⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287539",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzUzOSwibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZEdFNWRMYnM0az0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImI2NDNmZGRjNzgxOWE4NzAzZDhlNDhiMmY2MGJhMDdhIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTExMywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkyOX0.zn5VTwzqb1uOaEdllU-3wRlB-8OSf0PyggFu60QEQIE",
+      "thread_id": 139
+    },
+    "account2": {
+      "uid": 5173709972,
+      "account_id": "16036287540",
+      "name": "minqz⁷⁶²⁰",
+      "password": "minz_BIGBULLCHEATS_qkZxH3Oa",
+      "region": "ID",
+      "thread_id": 32,
+      "timestamp": "2026-06-14T19:42:18.090486"
+    },
+    "reason": "Sequential: 16036287539 & 16036287540",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:25"
+  },
+  {
+    "couple_id": "16036277468_16036277469",
+    "account1": {
+      "uid": 5173687008,
+      "password": "minz_BIGBULLCHEATS_Gdb4b2E2",
+      "name": "minqz⁹⁶⁶³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277468",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzQ2OCwibmlja25hbWUiOiJYQXhiU1VQYTR0cUF1ZEtFNWRMN2dRPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImI5NWJmODVmMzJkM2RiMmVmMzZjNzA3MGNmOTAxMzA2IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NzAwOCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxNH0.iaJG6RXuNiAIX_1X_uO_yNHz4xk9bMbsqH7Cq9CV7k0",
+      "thread_id": 121
+    },
+    "account2": {
+      "uid": 5173686539,
+      "account_id": "16036277469",
+      "name": "minqz⁸²¹²",
+      "password": "minz_BIGBULLCHEATS_LBzB1zWV",
+      "region": "ID",
+      "thread_id": 11,
+      "timestamp": "2026-06-14T19:40:41.310664"
+    },
+    "reason": "Sequential: 16036277468 & 16036277469",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:26"
+  },
+  {
+    "couple_id": "16036287361_16036287360",
+    "account1": {
+      "uid": 5173709123,
+      "password": "minz_BIGBULLCHEATS_IcleJ1Kt",
+      "name": "minqz²²⁶⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287361",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzM2MSwibmlja25hbWUiOiJYQXhiU1VQNjBhSFEydVhRaHVXUCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYjY3N2UzOGQwYjk2Y2I1Yzc3ZTMzZGE4NWYxNjVlMDYiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA5MTIzLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTI5fQ.XOtp5hdz-ZnHPxewSq6QxjNNoO3Ho3ECiO3uaPKl8vw",
+      "thread_id": 141
+    },
+    "account2": {
+      "uid": 5173709656,
+      "account_id": "16036287360",
+      "name": "minqz⁸⁸⁸⁷",
+      "password": "minz_BIGBULLCHEATS_0Gm6HbGM",
+      "region": "ID",
+      "thread_id": 4,
+      "timestamp": "2026-06-14T19:42:15.005616"
+    },
+    "reason": "Sequential: 16036287361 & 16036287360",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:30"
+  },
+  {
+    "couple_id": "16036282228_16036282227",
+    "account1": {
+      "uid": 5173698262,
+      "password": "minz_BIGBULLCHEATS_jLVoyieN",
+      "name": "minqz⁸⁴²²",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282228",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjIyOCwibmlja25hbWUiOiJYQXhiU1VQYTR0dUF1ZENrMXFhTCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMDYxMzc0MzkzNTBlZmJjOGE4NTQ5MDNjY2E4ZmI3NWEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNjk4MjYyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0ODY3fQ.E2ziq9dtf3aw6BKpVAZuH1gx5p6QFXiF6mUigndUrFw",
+      "thread_id": 96
+    },
+    "account2": {
+      "uid": 5173697947,
+      "account_id": "16036282227",
+      "name": "minqz³⁶⁸⁰",
+      "password": "minz_BIGBULLCHEATS_BiQmKtx2",
+      "region": "ID",
+      "thread_id": 115,
+      "timestamp": "2026-06-14T19:41:13.457579"
+    },
+    "reason": "Sequential: 16036282228 & 16036282227",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:30"
+  },
+  {
+    "couple_id": "16036282237_16036282238",
+    "account1": {
+      "uid": 5173697770,
+      "password": "minz_BIGBULLCHEATS_AK0058iF",
+      "name": "minqz⁶⁰²⁹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036282237",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4MjIzNywibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZFNrMW9hNGl3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImJkMDVlYWZkOTFhMDExNjY3MmE1MTg0OGVlZWQxZDZkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY5Nzc3MCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDg2N30.oBatbqlkVOAIYD1zgXsRyHyH8T-GU9IAsMMw2EbCqnk",
+      "thread_id": 109
+    },
+    "account2": {
+      "uid": 5173697880,
+      "account_id": "16036282238",
+      "name": "minqz⁶⁴⁷⁹",
+      "password": "minz_BIGBULLCHEATS_knEIWhCT",
+      "region": "ID",
+      "thread_id": 116,
+      "timestamp": "2026-06-14T19:41:14.051744"
+    },
+    "reason": "Sequential: 16036282237 & 16036282238",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:33"
+  },
+  {
+    "couple_id": "16036287528_16036287527",
+    "account1": {
+      "uid": 5173709985,
+      "password": "minz_BIGBULLCHEATS_ug1Csga3",
+      "name": "minqz⁸¹¹⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287528",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzUyOCwibmlja25hbWUiOiJYQXhiU1VQYTR0dWdnYWJmaHVXUCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNTM1OGU1ZTQxZmUyOWIxYzA5NWE0ODYyY2MwMjI1NzUiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA5OTg1LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTI5fQ.eYHKpoZ8UhA4yo_mFqYY9sddRGlKmEChuyShi_TmoY8",
+      "thread_id": 10
+    },
+    "account2": {
+      "uid": 5173709589,
+      "account_id": "16036287527",
+      "name": "minqz⁸⁸⁶¹",
+      "password": "minz_BIGBULLCHEATS_hkXVLFBd",
+      "region": "ID",
+      "thread_id": 50,
+      "timestamp": "2026-06-14T19:42:19.018904"
+    },
+    "reason": "Sequential: 16036287528 & 16036287527",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:34"
+  },
+  {
+    "couple_id": "16036287281_16036287280",
+    "account1": {
+      "uid": 5173709114,
+      "password": "minz_BIGBULLCHEATS_OcZtpnZS",
+      "name": "minqz¹⁷¹⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287281",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzI4MSwibmlja25hbWUiOiJYQXhiU1VQNjJvSGpqNmJmaHVXQiIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYTMyMTI0MTJhODM5OWZhYmJhYTRiM2YzMmQ5OTEyZGIiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA5MTE0LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTI4fQ.ztw5V0-MVCDO9RelYYJn-n5SLEV7stG7vWi_owcatt8",
+      "thread_id": 48
+    },
+    "account2": {
+      "uid": 5173709440,
+      "account_id": "16036287280",
+      "name": "minqz⁸²³³",
+      "password": "minz_BIGBULLCHEATS_cujWIslj",
+      "region": "ID",
+      "thread_id": 61,
+      "timestamp": "2026-06-14T19:42:14.987997"
+    },
+    "reason": "Sequential: 16036287281 & 16036287280",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:35"
+  },
+  {
+    "couple_id": "16036287208_16036287209",
+    "account1": {
+      "uid": 5173709077,
+      "password": "minz_BIGBULLCHEATS_dIwgPxLO",
+      "name": "minqz²²⁹⁰",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287208",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzIwOCwibmlja25hbWUiOiJYQXhiU1VQNjBhSFEydVhmaHVXSiIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNzkyM2ZlMmYyNmViNDMxM2U0ZTZmNzc5ZjMwMWI1YmYiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA5MDc3LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTI3fQ.vwGPWD1jDTMxHz-e48vrqT9iMDSiv0KIEqx9qqm7lgQ",
+      "thread_id": 137
+    },
+    "account2": {
+      "uid": 5173709154,
+      "account_id": "16036287209",
+      "name": "minqz⁹⁸⁸¹",
+      "password": "minz_BIGBULLCHEATS_kYZEgENS",
+      "region": "ID",
+      "thread_id": 117,
+      "timestamp": "2026-06-14T19:42:20.214636"
+    },
+    "reason": "Sequential: 16036287208 & 16036287209",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:36"
+  },
+  {
+    "couple_id": "16036287671_16036287672",
+    "account1": {
+      "uid": 5173709358,
+      "password": "minz_BIGBULLCHEATS_HNGQnTB7",
+      "name": "minqz⁰⁶⁷⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287671",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzY3MSwibmlja25hbWUiOiJYQXhiU1VQYTR0T0F1ZEtFNWRQYnM0az0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImIxYjA2YjhjOGU1Y2RjOGY5OTIwNmU3YjBjZmI2OTRjIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTM1OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkzMH0.mQA6J6cZ7itoERyOp5E_cJ5fahKeWu713LGqTKsp-Nk",
+      "thread_id": 75
+    },
+    "account2": {
+      "uid": 5173710293,
+      "account_id": "16036287672",
+      "name": "minqz⁸¹⁸⁶",
+      "password": "minz_BIGBULLCHEATS_4kL2LRLA",
+      "region": "ID",
+      "thread_id": 74,
+      "timestamp": "2026-06-14T19:42:15.467312"
+    },
+    "reason": "Sequential: 16036287671 & 16036287672",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:36"
+  },
+  {
+    "couple_id": "16036287343_16036287342",
+    "account1": {
+      "uid": 5173708941,
+      "password": "minz_BIGBULLCHEATS_eTXY0FeY",
+      "name": "minqz⁸²⁶³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287343",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzM0Mywibmlja25hbWUiOiJYQXhiU1VQYTR0dWdpb2JuMHFhSyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNDkyYWM2NzM0Nzc3MzA4YjFlYTUyNmY3YWQ1NjJjMDEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA4OTQxLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTI3fQ.qalRPoiRueZQ_HR7w-Fqos_f2eaYLOzdyBGcAbUEWqU",
+      "thread_id": 146
+    },
+    "account2": {
+      "uid": 5173709050,
+      "account_id": "16036287342",
+      "name": "minqz⁵²⁴⁸",
+      "password": "minz_BIGBULLCHEATS_tp8ldp6c",
+      "region": "ID",
+      "thread_id": 103,
+      "timestamp": "2026-06-14T19:42:14.824291"
+    },
+    "reason": "Sequential: 16036287343 & 16036287342",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:37"
+  },
+  {
+    "couple_id": "16036287480_16036287479",
+    "account1": {
+      "uid": 5173709797,
+      "password": "minz_BIGBULLCHEATS_fR17hXb7",
+      "name": "minqz⁵⁸³⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287480",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzQ4MCwibmlja25hbWUiOiJYQXhiU1VQYTR0YUF1ZHlrMTRhNGlnPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijk0ZjJiYmYwNTc5NTMyZWNiNDFmNjYxZGRiMzRmNGRmIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTc5NywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkzMn0.ognwpCQijTMo9TEtv3cItN9dZhhEqaiCwMj40qIcWSs",
+      "thread_id": 111
+    },
+    "account2": {
+      "uid": 5173709007,
+      "account_id": "16036287479",
+      "name": "minqz⁰⁴¹⁵",
+      "password": "minz_BIGBULLCHEATS_w8N3MFbg",
+      "region": "ID",
+      "thread_id": 149,
+      "timestamp": "2026-06-14T19:42:15.597109"
+    },
+    "reason": "Sequential: 16036287480 & 16036287479",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:38"
+  },
+  {
+    "couple_id": "16036276871_16036276870",
+    "account1": {
+      "uid": 5173686563,
+      "password": "minz_BIGBULLCHEATS_rci4Suz2",
+      "name": "minqz⁶⁵¹⁰",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036276871",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3Njg3MSwibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZEdrM1lhNGdnPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjA3MjM5NzRjMWRhNzFjN2FhYWMxMTc3MmU2MjkwNmI0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NjU2MywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxNH0.gtVPWbz_mecbHWyJ5CMU2-jRo3Cq_TOg0vGYALowvI4",
+      "thread_id": 18
+    },
+    "account2": {
+      "uid": 5173686649,
+      "account_id": "16036276870",
+      "name": "minqz⁹⁶²⁹",
+      "password": "minz_BIGBULLCHEATS_Pv2C8IG1",
+      "region": "ID",
+      "thread_id": 133,
+      "timestamp": "2026-06-14T19:40:52.477067"
+    },
+    "reason": "Sequential: 16036276871 & 16036276870",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:38"
+  },
+  {
+    "couple_id": "16036277250_16036277251",
+    "account1": {
+      "uid": 5173687060,
+      "password": "minz_BIGBULLCHEATS_RoYJVOEe",
+      "name": "minqz³⁸⁰⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036277250",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI3NzI1MCwibmlja25hbWUiOiJYQXhiU1VQNjBJSGpnSWJuMUlhNGlnPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjIyODlmMTQwODRiNDM1MjNlOGExNGVlMGJiMzc0Mjk4IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzY4NzA2MCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDgxNH0.Ocn4IYbfrjAo_WZ7zhyNai3pXDWOFCxP4lbxzd6P_lY",
+      "thread_id": 130
+    },
+    "account2": {
+      "uid": 5173686679,
+      "account_id": "16036277251",
+      "name": "minqz⁷³⁴³",
+      "password": "minz_BIGBULLCHEATS_Q5AiprN4",
+      "region": "ID",
+      "thread_id": 119,
+      "timestamp": "2026-06-14T19:41:14.739417"
+    },
+    "reason": "Sequential: 16036277250 & 16036277251",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:40"
+  },
+  {
+    "couple_id": "16036287373_16036287374",
+    "account1": {
+      "uid": 5173709562,
+      "password": "minz_BIGBULLCHEATS_AUMIXa5S",
+      "name": "minqz³⁹⁸²",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287373",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzM3Mywibmlja25hbWUiOiJYQXhiU1VQNjBJSGpnWWJuM0thTCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNGQ3NWU1YTRmNTdhOWVlYjhiNWUzNTlhYTVhOTUyN2UiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA5NTYyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTI3fQ.VG5t46FbmaBv2TUd0b37HQ0_FTtw_wCfaTTV_M_dJqI",
+      "thread_id": 110
+    },
+    "account2": {
+      "uid": 5173708835,
+      "account_id": "16036287374",
+      "name": "minqz⁷⁸⁴²",
+      "password": "minz_BIGBULLCHEATS_8s9S8TSq",
+      "region": "ID",
+      "thread_id": 132,
+      "timestamp": "2026-06-14T19:42:20.218673"
+    },
+    "reason": "Sequential: 16036287373 & 16036287374",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:42"
+  },
+  {
+    "couple_id": "16036287245_16036287246",
+    "account1": {
+      "uid": 5173708816,
+      "password": "minz_BIGBULLCHEATS_AiV5651G",
+      "name": "minqz¹⁰²⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287245",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzI0NSwibmlja25hbWUiOiJYQXhiU1VQNjJvSGppS2JVaHVXQiIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNDA2MTY4NDU2MGY4MWQxYmE5OTM2NWY4ZGE0NDk1NWMiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA4ODE2LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTI5fQ.QaneoV58FJGCc68mYwZrkN3sODhx9Hfii2koIm5fokM",
+      "thread_id": 13
+    },
+    "account2": {
+      "uid": 5173709431,
+      "account_id": "16036287246",
+      "name": "minqz⁶³⁶⁴",
+      "password": "minz_BIGBULLCHEATS_ymy4NGMS",
+      "region": "ID",
+      "thread_id": 148,
+      "timestamp": "2026-06-14T19:42:38.837887"
+    },
+    "reason": "Sequential: 16036287245 & 16036287246",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:44"
+  },
+  {
+    "couple_id": "16036287583_16036287584",
+    "account1": {
+      "uid": 5173709581,
+      "password": "minz_BIGBULLCHEATS_VkRCFaXq",
+      "name": "minqz⁹³⁵⁰",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287583",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzU4Mywibmlja25hbWUiOiJYQXhiU1VQYTR0cWdpNGJuMFlhNGdnPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjgwODYwOGVkYjRlNDE0MzIzMTUxNWIxY2E2MjUxNzc3IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTU4MSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkzMH0.4AMMgWLYULhaX3Wxkv9lsWrB5sCDBos0J3EJMILIhcY",
+      "thread_id": 63
+    },
+    "account2": {
+      "uid": 5173710229,
+      "account_id": "16036287584",
+      "name": "minqz⁴⁴²⁹",
+      "password": "minz_BIGBULLCHEATS_Kwx2tGqw",
+      "region": "ID",
+      "thread_id": 182,
+      "timestamp": "2026-06-14T19:42:19.621722"
+    },
+    "reason": "Sequential: 16036287583 & 16036287584",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:45"
+  },
+  {
+    "couple_id": "16036287506_16036287505",
+    "account1": {
+      "uid": 5173709799,
+      "password": "minz_BIGBULLCHEATS_fQvD3Ic0",
+      "name": "minqz⁸¹⁰⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287506",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzUwNiwibmlja25hbWUiOiJYQXhiU1VQYTR0dWdnWWJuMUlhNGhBPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijc4NDYwZmJhNzgwOWIyZWFkOTkyOTAzMTExYWY3NThlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTc5OSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkyOX0.bOT5kD18AQHpQ7bK2HtQ_bwsF45hl0JbtWB4_azMUN4",
+      "thread_id": 28
+    },
+    "account2": {
+      "uid": 5173709336,
+      "account_id": "16036287505",
+      "name": "minqz⁷³³⁸",
+      "password": "minz_BIGBULLCHEATS_T1iidv9H",
+      "region": "ID",
+      "thread_id": 102,
+      "timestamp": "2026-06-14T19:42:19.701491"
+    },
+    "reason": "Sequential: 16036287506 & 16036287505",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:46"
+  },
+  {
+    "couple_id": "16036287683_16036287684",
+    "account1": {
+      "uid": 5173710408,
+      "password": "minz_BIGBULLCHEATS_duEfCbzO",
+      "name": "minqz⁴⁷⁹⁹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287683",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzY4Mywibmlja25hbWUiOiJYQXhiU1VQYTR0ZUF1ZE9FNWQzYnM0Zz0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImUzZjk5NjUwNjk4MTZkYzg0MzI5OTg5MTYwM2FlZmZjIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcxMDQwOCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkzMH0._foaMdvrxt045r_ATMggqkkuqInw72VSF9ObFLkEHjw",
+      "thread_id": 115
+    },
+    "account2": {
+      "uid": 5173709864,
+      "account_id": "16036287684",
+      "name": "minqz⁴¹⁷⁰",
+      "password": "minz_BIGBULLCHEATS_pe0OSyZE",
+      "region": "ID",
+      "thread_id": 189,
+      "timestamp": "2026-06-14T19:42:16.548391"
+    },
+    "reason": "Sequential: 16036287683 & 16036287684",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:48"
+  },
+  {
+    "couple_id": "16036287599_16036287598",
+    "account1": {
+      "uid": 5173709555,
+      "password": "minz_BIGBULLCHEATS_S9tGRs25",
+      "name": "minqz⁹⁰⁷³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287599",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzU5OSwibmlja25hbWUiOiJYQXhiU1VQYTR0cUF1ZFNFNWRQN2dRPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjIyYjZlYzE0MWE5YjkzMDU3MDQyMTkzYzM1ZTI5Y2U2IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTU1NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkzMH0.yA2nntJ15Pn2Hr01YP94ENaxb4PhRe46wNoXntm89U8",
+      "thread_id": 174
+    },
+    "account2": {
+      "uid": 5173709814,
+      "account_id": "16036287598",
+      "name": "minqz⁶²⁴⁰",
+      "password": "minz_BIGBULLCHEATS_4gX08jB4",
+      "region": "ID",
+      "thread_id": 190,
+      "timestamp": "2026-06-14T19:42:37.617798"
+    },
+    "reason": "Sequential: 16036287599 & 16036287598",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:49"
+  },
+  {
+    "couple_id": "16036287579_16036287580",
+    "account1": {
+      "uid": 5173709133,
+      "password": "minz_BIGBULLCHEATS_E3OrKpQB",
+      "name": "minqz⁷⁷¹¹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287579",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzU3OSwibmlja25hbWUiOiJYQXhiU1VQYTR0U0F1ZE9rM2FhQSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMzEzNzQxMGIwYTQ3NzYyYTY5YTBmODZiZjk1NzIyNWIiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA5MTMzLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTMwfQ.D-FM_mEESZqOmdInoNxVS_gd4HvkDhKTreKq7YoP9Ec",
+      "thread_id": 25
+    },
+    "account2": {
+      "uid": 5173710425,
+      "account_id": "16036287580",
+      "name": "minqz⁶²⁷⁷",
+      "password": "minz_BIGBULLCHEATS_ltolJr3P",
+      "region": "ID",
+      "thread_id": 104,
+      "timestamp": "2026-06-14T19:42:24.914359"
+    },
+    "reason": "Sequential: 16036287579 & 16036287580",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:50"
+  },
+  {
+    "couple_id": "16036287372_16036287371",
+    "account1": {
+      "uid": 5173709144,
+      "password": "minz_BIGBULLCHEATS_7Rydp8ua",
+      "name": "minqz²⁰²⁷",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287372",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzM3Miwibmlja25hbWUiOiJYQXhiU1VQNjBZSGppS2JVaHVXTyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYmM3MmZkNTAxYjAzNzBjYzZlMmFmNTE1MThjOTA3ZTAiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzA5MTQ0LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTMwfQ.R6zKgq2vM9gz5zw6ia3YAgIsBZ9edNX2lh8ZzQNZIYc",
+      "thread_id": 199
+    },
+    "account2": {
+      "uid": 5173709382,
+      "account_id": "16036287371",
+      "name": "minqz⁶⁸⁶⁹",
+      "password": "minz_BIGBULLCHEATS_8a1awSkc",
+      "region": "ID",
+      "thread_id": 157,
+      "timestamp": "2026-06-14T19:42:31.597735"
+    },
+    "reason": "Sequential: 16036287372 & 16036287371",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:50"
+  },
+  {
+    "couple_id": "16036287518_16036287519",
+    "account1": {
+      "uid": 5173709712,
+      "password": "minz_BIGBULLCHEATS_OEyBKGd7",
+      "name": "minqz⁴³⁷⁵",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287518",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzUxOCwibmlja25hbWUiOiJYQXhiU1VQYTR0ZWdpNGJuMDRhNGh3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImQ0NjM2MDRmODU0Njg3OTU4ZDJjZTYxNjk3ODExM2IyIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTcxMiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkzMX0.IEQnFzeemHFFd5iOvu7ApGpB7OTbHRgzoT7lWmv3I2k",
+      "thread_id": 144
+    },
+    "account2": {
+      "uid": 5173709125,
+      "account_id": "16036287519",
+      "name": "minqz⁸⁶⁸⁶",
+      "password": "minz_BIGBULLCHEATS_oYD7KV30",
+      "region": "ID",
+      "thread_id": 19,
+      "timestamp": "2026-06-14T19:42:26.112326"
+    },
+    "reason": "Sequential: 16036287518 & 16036287519",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:50"
+  },
+  {
+    "couple_id": "16036287466_16036287467",
+    "account1": {
+      "uid": 5173708874,
+      "password": "minz_BIGBULLCHEATS_lkUCUVmD",
+      "name": "minqz⁵⁵⁷²",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287466",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzQ2Niwibmlja25hbWUiOiJYQXhiU1VQYTR0YUF1ZEdFNWRQN2dBPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjBiZTgwZmQyZDA2NmExY2QxMjljYzQyZTE5NjRmNTU2IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwODg3NCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkyOX0.b8kLUAsHqC4q7TCVKSCYFwl8n7tPGWi9sMw2cQ1GdIg",
+      "thread_id": 76
+    },
+    "account2": {
+      "uid": 5173709061,
+      "account_id": "16036287467",
+      "name": "minqz²⁶⁵⁷",
+      "password": "minz_BIGBULLCHEATS_mJ4kaA2E",
+      "region": "ID",
+      "thread_id": 162,
+      "timestamp": "2026-06-14T19:42:15.846970"
+    },
+    "reason": "Sequential: 16036287466 & 16036287467",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:50"
+  },
+  {
+    "couple_id": "16036287377_16036287376",
+    "account1": {
+      "uid": 5173709494,
+      "password": "minz_BIGBULLCHEATS_yQhJosEH",
+      "name": "minqz⁶⁹⁵¹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036287377",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI4NzM3Nywibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZDJFNWRIN2l3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjAwMmZmYWU1YzE2NmJlOWE3MWY1NzdlMGVkZjUyMjkyIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcwOTQ5NCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDkyOX0.3dxoFBahozgBB-KH7bigUwWbjyKASDQRkgb9ockkL1I",
+      "thread_id": 123
+    },
+    "account2": {
+      "uid": 5173708952,
+      "account_id": "16036287376",
+      "name": "minqz⁶⁰⁵⁸",
+      "password": "minz_BIGBULLCHEATS_GmlN9MGk",
+      "region": "ID",
+      "thread_id": 106,
+      "timestamp": "2026-06-14T19:42:16.680753"
+    },
+    "reason": "Sequential: 16036287377 & 16036287376",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:42:50"
+  },
+  {
+    "couple_id": "16036292967_16036292968",
+    "account1": {
+      "uid": 5173720610,
+      "password": "minz_BIGBULLCHEATS_0rmeSHvF",
+      "name": "minqz¹³³⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036292967",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5Mjk2Nywibmlja25hbWUiOiJYQXhiU1VQNjJxSFIrdGVFNWRJPSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMmZiOWFhNGRlYWZmZGRlZWExYTlhNjcwZDgyYmMyNzYiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzIwNjEwLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTg3fQ.8Z1mx67nk3AHFt0jDBZ0aEc7E4KFcQewOj4fXpF_LoY",
+      "thread_id": 194
+    },
+    "account2": {
+      "uid": 5173720217,
+      "account_id": "16036292968",
+      "name": "minqz⁹⁸⁶³",
+      "password": "minz_BIGBULLCHEATS_fY4c1Ihv",
+      "region": "ID",
+      "thread_id": 185,
+      "timestamp": "2026-06-14T19:43:11.818037"
+    },
+    "reason": "Sequential: 16036292967 & 16036292968",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036292933_16036292932",
+    "account1": {
+      "uid": 5173720170,
+      "password": "minz_BIGBULLCHEATS_0jBOuQHE",
+      "name": "minqz⁹⁹⁹¹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036292933",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MjkzMywibmlja25hbWUiOiJYQXhiU1VQYTR0cUF1ZDJFNWQzN2l3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijc0NGFhNWM4MTc2NDBjMGI3NGI0M2Q3MzY3MzQ5NWJhIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMDE3MCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk4Nn0.rEvsYMpPsPkQPPhnYK7XiPlDbmNaiAWZl48MedG6ZSE",
+      "thread_id": 67
+    },
+    "account2": {
+      "uid": 5173720224,
+      "account_id": "16036292932",
+      "name": "minqz³⁸²⁹",
+      "password": "minz_BIGBULLCHEATS_E3EnyfeY",
+      "region": "ID",
+      "thread_id": 26,
+      "timestamp": "2026-06-14T19:43:11.817591"
+    },
+    "reason": "Sequential: 16036292933 & 16036292932",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036293007_16036293006",
+    "account1": {
+      "uid": 5173720723,
+      "password": "minz_BIGBULLCHEATS_hfgacqE9",
+      "name": "minqz⁸⁷⁴³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036293007",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MzAwNywibmlja25hbWUiOiJYQXhiU1VQYTR0dUF1ZE9FNWREN2dRPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImRmZjQyZTc4OGJkNmExODEzNTg3MTdhYmUxNTdhZmZkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMDcyMywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk4OH0.TL0VbUfqqbTC6poYTt57lFk4gSM2y3R1xMsmb9a911M",
+      "thread_id": 4
+    },
+    "account2": {
+      "uid": 5173720832,
+      "account_id": "16036293006",
+      "name": "minqz¹³⁴⁷",
+      "password": "minz_BIGBULLCHEATS_ZZGXSZTM",
+      "region": "ID",
+      "thread_id": 172,
+      "timestamp": "2026-06-14T19:43:11.842486"
+    },
+    "reason": "Sequential: 16036293007 & 16036293006",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036292910_16036292909",
+    "account1": {
+      "uid": 5173720177,
+      "password": "minz_BIGBULLCHEATS_HAtWUdsm",
+      "name": "minqz⁵³⁶³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036292910",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MjkxMCwibmlja25hbWUiOiJYQXhiU1VQYTR0YWdpNGJuMHFhSyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYzUzYWYzM2M2ZTVkMTI3NDM1ZGYwMzg3NWMzNTcwNWUiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlNHIiwiZXh0ZXJuYWxfdWlkIjo1MTczNzIwMTc3LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUzIiwiZXhwIjoxNzgxNDk0OTg1fQ.vysLk8-Ii-chPuGTaVPcPL5WtrqU7TOYnZTyDlF3K-k",
+      "thread_id": 129
+    },
+    "account2": {
+      "uid": 5173720221,
+      "account_id": "16036292909",
+      "name": "minqz⁵⁰⁷⁷",
+      "password": "minz_BIGBULLCHEATS_xB5JSmuw",
+      "region": "ID",
+      "thread_id": 134,
+      "timestamp": "2026-06-14T19:43:08.482428"
+    },
+    "reason": "Sequential: 16036292910 & 16036292909",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036293197_16036293198",
+    "account1": {
+      "uid": 5173721048,
+      "password": "minz_BIGBULLCHEATS_6rHEEzvO",
+      "name": "minqz⁸⁰⁶⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036293197",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MzE5Nywibmlja25hbWUiOiJYQXhiU1VQYTR0dUF1ZFNFNWRMYnM0Yz0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjJiNDliZWNkOTA4NDdiMGZjOGI0NmVmZWVjZGM2ZWQwIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMTA0OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk5MH0.f8VydCI46KcNwz9dO614vKZl9t1eKVT5oV8dvkOdLaw",
+      "thread_id": 89
+    },
+    "account2": {
+      "uid": 5173720717,
+      "account_id": "16036293198",
+      "name": "minqz¹⁹⁷⁹",
+      "password": "minz_BIGBULLCHEATS_SDQEH9N5",
+      "region": "ID",
+      "thread_id": 51,
+      "timestamp": "2026-06-14T19:43:11.909259"
+    },
+    "reason": "Sequential: 16036293197 & 16036293198",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036293080_16036293079",
+    "account1": {
+      "uid": 5173720990,
+      "password": "minz_BIGBULLCHEATS_Cf6cyx1h",
+      "name": "minqz⁹⁷³⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036293080",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MzA4MCwibmlja25hbWUiOiJYQXhiU1VQYTR0cUF1ZE9rMTRhNGlnPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjBkNzQwMzE3MDk1MjBmYzgwZjdjZjJhZGE5YWY0NWJjIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMDk5MCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk4N30.TQe5p89cif25jy6h7EUM9JzBRllnEQNsxMf3qZfeJCk",
+      "thread_id": 46
+    },
+    "account2": {
+      "uid": 5173720752,
+      "account_id": "16036293079",
+      "name": "minqz⁰⁷¹²",
+      "password": "minz_BIGBULLCHEATS_LxjQ2TVn",
+      "region": "ID",
+      "thread_id": 145,
+      "timestamp": "2026-06-14T19:43:11.910065"
+    },
+    "reason": "Sequential: 16036293080 & 16036293079",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036293191_16036293192",
+    "account1": {
+      "uid": 5173720892,
+      "password": "minz_BIGBULLCHEATS_FnVjQdEh",
+      "name": "minqz⁰⁹⁵⁸",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036293191",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MzE5MSwibmlja25hbWUiOiJYQXhiU1VQYTR0T0F1ZDJFNWRIYnM0az0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjFkN2FhZWM3M2VjMjY1YmQzZTUzNGY0NDA1NTdlMjMwIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMDg5MiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk4OX0.pg6d5FAhWjUQ-ToRBPIOKs4RKUBZG_w8YGyd-ZitaRg",
+      "thread_id": 7
+    },
+    "account2": {
+      "uid": 5173720842,
+      "account_id": "16036293192",
+      "name": "minqz⁵²⁸⁶",
+      "password": "minz_BIGBULLCHEATS_WVmZO31m",
+      "region": "ID",
+      "thread_id": 64,
+      "timestamp": "2026-06-14T19:43:11.795035"
+    },
+    "reason": "Sequential: 16036293191 & 16036293192",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036293012_16036293013",
+    "account1": {
+      "uid": 5173720395,
+      "password": "minz_BIGBULLCHEATS_ViT2CVBf",
+      "name": "minqz⁶⁴⁶⁶",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036293012",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MzAxMiwibmlja25hbWUiOiJYQXhiU1VQYTR0V0F1ZENFNWRMYnM0Yz0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjYxNGM3Njc4YmMwMzEzMjgyYTQ4NjM0MDZjN2QxZTljIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMDM5NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk4N30.hZbjc8Rlx8eM7pf6uYCh0tPeODBoldRKWXqmqBgGfQ4",
+      "thread_id": 6
+    },
+    "account2": {
+      "uid": 5173720844,
+      "account_id": "16036293013",
+      "name": "minqz⁵²⁷¹",
+      "password": "minz_BIGBULLCHEATS_TKdkM7Ge",
+      "region": "ID",
+      "thread_id": 178,
+      "timestamp": "2026-06-14T19:43:11.820820"
+    },
+    "reason": "Sequential: 16036293012 & 16036293013",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036293221_16036293220",
+    "account1": {
+      "uid": 5173720910,
+      "password": "minz_BIGBULLCHEATS_7t2MJOLv",
+      "name": "minqz⁵⁰⁸³",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036293221",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MzIyMSwibmlja25hbWUiOiJYQXhiU1VQYTR0YUF1ZFNFNWR6N2dRPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImI0Y2JlZGQyNDhhZThjYTYyNGZiNWFjODdjNzgyN2FkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMDkxMCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk4OX0._NmvOekDpqRkmbq9NmxX_4_LUIfWM4EYl2YbMgjYgUs",
+      "thread_id": 151
+    },
+    "account2": {
+      "uid": 5173721165,
+      "account_id": "16036293220",
+      "name": "minqz⁵⁷³⁰",
+      "password": "minz_BIGBULLCHEATS_QKxZEQEA",
+      "region": "ID",
+      "thread_id": 50,
+      "timestamp": "2026-06-14T19:43:11.915405"
+    },
+    "reason": "Sequential: 16036293221 & 16036293220",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036292936_16036292937",
+    "account1": {
+      "uid": 5173720206,
+      "password": "minz_BIGBULLCHEATS_MBRA0Xuy",
+      "name": "minqz⁰⁷⁹²",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036292936",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5MjkzNiwibmlja25hbWUiOiJYQXhiU1VQYTR0T0F1ZE9FNWQzN2dBPT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjFkNjNmZWIxMjA4MzI3NzhiNWY5ZDhiMWY4MzliYTFkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMDIwNiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk4N30.kw4n4HkrG3B9EogPtD4Saq4gCjVmpgj5yNtdaXIE3MQ",
+      "thread_id": 131
+    },
+    "account2": {
+      "uid": 5173720579,
+      "account_id": "16036292937",
+      "name": "minqz⁰⁷⁸⁶",
+      "password": "minz_BIGBULLCHEATS_MHyoZp4H",
+      "region": "ID",
+      "thread_id": 77,
+      "timestamp": "2026-06-14T19:43:11.904721"
+    },
+    "reason": "Sequential: 16036292936 & 16036292937",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  },
+  {
+    "couple_id": "16036292991_16036292990",
+    "account1": {
+      "uid": 5173720593,
+      "password": "minz_BIGBULLCHEATS_XTOSzWoV",
+      "name": "minqz²⁰⁴⁹",
+      "region": "ID",
+      "status": "success",
+      "account_id": "16036292991",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxNjAzNjI5Mjk5MSwibmlja25hbWUiOiJYQXhiU1VQNjBZSGppSWJuMElhNGl3PT0iLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImNmYzA0YzBlZjQ3NDkxODU2OTc4NjdkYTZjMWNlM2VkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJTRyIsImV4dGVybmFsX3VpZCI6NTE3MzcyMDU5MywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MyIsImV4cCI6MTc4MTQ5NDk4Nn0.3szgUfQfexIRaft320Js67P9_PYQpiaZs_zpqcRhuy0",
+      "thread_id": 97
+    },
+    "account2": {
+      "uid": 5173720486,
+      "account_id": "16036292990",
+      "name": "minqz³³⁴⁷",
+      "password": "minz_BIGBULLCHEATS_w6FGCU3u",
+      "region": "ID",
+      "thread_id": 187,
+      "timestamp": "2026-06-14T19:43:11.915904"
+    },
+    "reason": "Sequential: 16036292991 & 16036292990",
+    "region": "ID",
+    "date_matched": "2026-06-14 19:43:11"
+  }
+]
